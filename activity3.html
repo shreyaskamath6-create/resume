@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Event Registration</title>
+    </head>
+    <body>
+        <h1>Event Registration</h1>
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="firstname">First Name: </label>
+                <input type="text" id="firstname" name="firstname" value="Shreyas"><br><br>
+
+                <label for="lastname">Last Name: </label>
+                <input type="text" id="lastname" name="lastname" value="Kamath"><br><br>
+
+                <label for="email">Email: </label>
+                <input type="email" id="email" name="email" value="Shreyaskamathdbtech24@gmail.com"><br><br>
+
+                <label for="dob">Date of Birth: </label>
+                <input type="text" id="dob" name="dob" placeholder="dd-mm-yyyy"><br><br>
+
+                <label for="phonenumber">Phone Number: </label>
+                <input type="text" id="phonenumber" name="phonenumber" value="1234567890"><br><br>
+
+                <label for="universityid">University ID Card: </label>
+                <input type="file" id="universityid" name="universityid"><br><br>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Event Deatils</legend>
+                <label for="event">Select Event:</label>
+                <select id="event" name="event">
+                <option value="workshop">workshop on Environmental Conservation</option>
+                </select><br><br>
+
+                <label for="registationtype">Registration Type:</label>
+                
+                <!-- <label for="student">Student</label> -->
+                <input type="radio" id="student" name="registationtype" value="student">
+                <label for="student">Student</label>
+                
+                <input type="radio" id="faculty" name="registationtype" value="faculty">
+                <label for="faculty">Faculty</label>
+
+                <input type="radio" id="other" name="registationtype" value="other">
+                <label for="other">Other</label><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information(Optional)</legend>
+
+                <label for="comments">Comments: </label><br>
+                <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Food Selection</legend>
+                <label for="food">Select Food:</label>
+                <input type="text" id="food" name="food"><br><br>
+            </fieldset>
+
+            <input type="submit" value="register">
+            
+        </form>
+    </body>
+</html>

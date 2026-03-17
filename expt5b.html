@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: rgba(24, 144, 209, 0.267);
+        }
+
+        label {
+            font-size: 18px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        select {
+            width: 300px;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #fff;
+        }
+
+        select:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>ABOUT RVU</h1>
+    <form>
+        <label for="about-rvu">Choose an option:</label>
+        <select id="about-rvu" name="about-rvu">
+            <option value="glance">RVU at a Glance</option>
+            <option value="leadership">Leadership</option>
+            <option value="faculty">Faculty</option>
+            <option value="infrastructure">Infrastructure</option>
+            <option value="collaborations">Collaborations</option>
+            <option value="disclosures">Disclosures</option>
+            <option value="approvals">Approvals</option>
+        </select>
+    </form>
+</body>
+</html>

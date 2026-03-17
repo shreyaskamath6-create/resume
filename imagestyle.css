@@ -1,0 +1,15 @@
+.image-card {
+    max-width: 200px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.image-card img {
+    width: 100%;
+    height: auto;
+}
+
+.card-content {
+    text-align: center;
+}
